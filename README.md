@@ -1,7 +1,7 @@
-- 👋 Hi, I’m Akash Kriplani, a senior front-end architect at Nagarro, Lucknow.
+- 👋 Hi, I’m Akash Kriplani, a senior full stack AI architect at Nagarro, Lucknow.
 - 👀 I’m interested in developing cool features in web applications using latest technology stacks.
 - 🌱 I have completed my Masters degree in Machine Learning and Artificial Intelligence from Liverpool John Moores University, UK.
-- 💞️ I’m looking to collaborate on any/every kind of web app. I hold expertise in Angular 2+ framework. I love to explore new technologies.
+- 💞️ I’m looking to collaborate on any/every kind of full stack app with AI first features. I hold expertise in Angular 2+ framework on UI and Python/PostgresQL on BE. I love to explore new technologies.
 - 📫 How to reach me - Please reach me on my LinkedIn profile - https://www.linkedin.com/in/akashkriplani25/
 
 Also, you can also get in touch with me on the following platforms:
@@ -19,19 +19,16 @@ Also, you can also get in touch with me on the following platforms:
   <img src="https://cdn.worldvectorlogo.com/logos/sass-1.svg" alt="SASS Logo" width="50" height="50"/>
   <img src="https://cdn.worldvectorlogo.com/logos/bootstrap-4.svg" alt="Bootstrap Logo" width="50" height="50"/>
   <img src="https://cdn.worldvectorlogo.com/logos/tailwind-css-1.svg" alt="Tailwind CSS Logo" width="50" height="50"/>
-  <img src="https://jsdelivr.net" alt="JavaScript Logo" width="50" height="50"/>
+  <img src="https://www.svgrepo.com/show/355081/js.svg" alt="JavaScript Logo" width="50" height="50"/>
   <img src="https://cdn.worldvectorlogo.com/logos/typescript.svg" alt="TypeScript Logo" width="50" height="50"/>
-  <!-- Angular Logo -->
-  <svg xmlns="http://www.w3.org/2000/svg" style="display:none"><symbol xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none" id="svgrepo-452156">
-  <path d="M16 2L3 7L5 24L16 30L27 24L29 7L16 2Z" fill="#DD0031"/>
-  <path d="M16 2V30L27 24L29 7L16 2Z" fill="#C3002F"/>
-  <path d="M15.9998 5.09375L7.87305 23.3638H10.9031L12.5368 19.2757H19.4348L21.0685 23.3638H24.0986L15.9998 5.09375ZM18.3736 16.7557H13.626L15.9998 11.0298L18.3736 16.7557Z" fill="white"/>
-  </symbol></svg>
-  <svg aria-hidden="true"><use href="#svgrepo-452156" /></svg>
+  <img src="https://www.svgrepo.com/show/452156/angular.svg" alt="Angular Logo" width="50" height="50"/>
   <img src="https://cdn.worldvectorlogo.com/logos/ngrx.svg" alt="NgRx Logo" width="50" height="50"/>
-  <img src="https://cdn.worldvectorlogo.com/logos/react-2.svg" alt="React Logo" width="50" height="50"/>
+  <img src="https://www.svgrepo.com/show/452092/react.svg" alt="React Logo" width="50" height="50"/>
   <img src="https://cdn.worldvectorlogo.com/logos/redux.svg" alt="Redux Logo" width="50" height="50"/>
   <img src="https://cdn.worldvectorlogo.com/logos/nodejs-icon.svg" alt="Node.js Logo" width="50" height="50"/>
+  <img src="https://www.svgrepo.com/show/452091/python.svg" alt="Python Logo" width="50" height="50"/>
+  <img src="https://www.svgrepo.com/show/330413/fastapi.svg" alt="FastAPI Logo" width="50" height="50"/>
+  <img src="https://www.svgrepo.com/show/354200/postgresql.svg" alt="PostgreSQL Logo" width="50" height="50"/>
   <img src="https://cdn.worldvectorlogo.com/logos/jquery-2.svg" alt="JQuery Logo" width="50" height="50"/>
   <img src="https://cdn.worldvectorlogo.com/logos/webpack.svg" alt="Webpack Logo" width="50" height="50"/>
   <img src="https://cdn.worldvectorlogo.com/logos/npm-square-red-1.svg" alt="NPM Logo" width="50" height="50"/>
